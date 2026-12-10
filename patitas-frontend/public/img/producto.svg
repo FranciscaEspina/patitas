@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300">
+  <rect width="400" height="300" fill="#F1F1F1"/>
+  <circle cx="60.0" cy="60.0" r="46" fill="#555555" opacity="0.08"/>
+  <circle cx="352.0" cy="245.99999999999997" r="70" fill="#555555" opacity="0.08"/>
+  <text x="200.0" y="186.0" font-size="120" text-anchor="middle">🐾</text>
+  <text x="200.0" y="274" font-family="Arial, sans-serif" font-size="22" font-weight="bold" fill="#555555" text-anchor="middle">Producto</text>
+</svg>

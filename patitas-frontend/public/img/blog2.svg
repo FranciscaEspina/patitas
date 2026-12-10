@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="320" viewBox="0 0 760 320">
+  <rect width="760" height="320" fill="#E6F0FF"/>
+  <circle cx="114.0" cy="64.0" r="46" fill="#244A82" opacity="0.08"/>
+  <circle cx="668.8" cy="262.4" r="70" fill="#244A82" opacity="0.08"/>
+  <text x="380.0" y="202.0" font-size="140" text-anchor="middle">🐈</text>
+  <text x="380.0" y="294" font-family="Arial, sans-serif" font-size="22" font-weight="bold" fill="#244A82" text-anchor="middle">Juego y bienestar</text>
+</svg>
